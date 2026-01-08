@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+openai
+faiss-cpu
+scikit-learn
+pandas
+numpy
+transformers
+torch
+sentence-transformers
+chromadb
+python-dotenv
+pypdf
